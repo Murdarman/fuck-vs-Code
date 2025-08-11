@@ -1,0 +1,357 @@
+2025-08-10 23:55:39,763 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.128.233.73:5000
+2025-08-10 23:55:39,763 [INFO] [33mPress CTRL+C to quit[0m
+2025-08-10 23:58:11,665 [INFO] 127.0.0.1 - - [10/Aug/2025 23:58:11] "[33mGET /webhook/sqiE2wnlgoGUNXRxrzRmYaL4M4wsFGc8yuaZsRFx HTTP/1.1[0m" 404 -
+2025-08-10 23:58:35,617 [INFO] 127.0.0.1 - - [10/Aug/2025 23:58:35] "[33mGET /webhook/sqiE2wnlgoGUNXRxrzRmYaL4M4wsFGc8yuaZsRFx HTTP/1.1[0m" 404 -
+2025-08-10 23:58:36,258 [INFO] 127.0.0.1 - - [10/Aug/2025 23:58:36] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-10 23:58:41,414 [INFO] 127.0.0.1 - - [10/Aug/2025 23:58:41] "[33mGET /webhook/sqiE2wnlgoGUNXRxrzRmYaL4M4wsFGc8yuaZsRFx HTTP/1.1[0m" 404 -
+2025-08-10 23:58:46,344 [INFO] 127.0.0.1 - - [10/Aug/2025 23:58:46] "[33mGET /webhook/sqiE2wnlgoGUNXRxrzRmYaL4M4wsFGc8yuaZsRFx HTTP/1.1[0m" 404 -
+2025-08-10 23:58:55,012 [INFO] 127.0.0.1 - - [10/Aug/2025 23:58:55] "[33mGET /webhook/sqiE2wnlgoGUNXRxrzRmYaL4M4wsFGc8yuaZsRFx HTTP/1.1[0m" 404 -
+2025-08-10 23:59:05,190 [INFO] 127.0.0.1 - - [10/Aug/2025 23:59:05] "[33mGET /webhook/sqiE2wnlgoGUNXRxrzRmYaL4M4wsFGc8yuaZsRFx HTTP/1.1[0m" 404 -
+2025-08-10 23:59:16,927 [INFO] 127.0.0.1 - - [10/Aug/2025 23:59:16] "[33mGET /webhook/sqiE2wnlgoGUNXRxrzRmYaL4M4wsFGc8yuaZsRFx HTTP/1.1[0m" 404 -
+2025-08-11 00:00:02,478 [INFO] 127.0.0.1 - - [11/Aug/2025 00:00:02] "[33mGET /webhook/sqiE2wnlgoGUNXRxrzRmYaL4M4wsFGc8yuaZsRFx HTTP/1.1[0m" 404 -
+2025-08-11 00:06:36,034 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.128.233.73:5000
+2025-08-11 00:06:36,035 [INFO] [33mPress CTRL+C to quit[0m
+2025-08-11 00:06:39,386 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:06:39,387 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:06:43,029 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:06:43,030 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:06:43,922 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:06:43,923 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:06:48,315 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:06:48,317 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:06:50,720 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:06:50,723 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:06:55,118 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:06:55,118 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:07:03,512 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:07:03,514 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:07:19,910 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:07:19,912 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:07:26,331 [INFO] 127.0.0.1 - - [11/Aug/2025 00:07:26] "GET / HTTP/1.1" 200 -
+2025-08-11 00:07:32,614 [INFO] 127.0.0.1 - - [11/Aug/2025 00:07:32] "GET / HTTP/1.1" 200 -
+2025-08-11 00:07:52,309 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:07:52,309 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:08:52,706 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:08:52,707 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:09:53,107 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:09:53,109 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:10:53,510 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:10:53,512 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:11:53,917 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:11:53,918 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:12:54,598 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:12:54,599 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:13:54,994 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:13:54,995 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+
+2025-08-11 00:14:55,394 [ERROR] Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+2025-08-11 00:14:55,395 [ERROR] Exception traceback:
+Traceback (most recent call last):
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 112, in raise_exceptions
+    raise self.exception_info
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/util.py", line 94, in run
+    task(*args, **kwargs)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "/Users/plug/Library/Python/3.9/lib/python/site-packages/telebot/apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: can't use getUpdates method while webhook is active; use deleteWebhook to delete the webhook first
+

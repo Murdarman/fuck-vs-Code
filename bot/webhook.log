@@ -1,0 +1,193 @@
+2025-08-10 01:30:29 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.128.233.73:5000
+2025-08-10 01:30:29 [INFO] [33mPress CTRL+C to quit[0m
+2025-08-10 01:30:31 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:30:31 [WARNING] Нет данных о донатах из API
+2025-08-10 01:31:49 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:31:49 [WARNING] Нет данных о донатах из API
+2025-08-10 01:41:16 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.128.233.73:5000
+2025-08-10 01:41:16 [INFO] [33mPress CTRL+C to quit[0m
+2025-08-10 01:41:19 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:41:19 [WARNING] Нет данных о донатах из API
+2025-08-10 01:42:34 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:42:34 [WARNING] Нет данных о донатах из API
+2025-08-10 01:42:49 [INFO] 127.0.0.1 - - [10/Aug/2025 01:42:49] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:42:50 [INFO] 127.0.0.1 - - [10/Aug/2025 01:42:50] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:42:50 [INFO] 127.0.0.1 - - [10/Aug/2025 01:42:50] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:43:16 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:43:16 [WARNING] Нет данных о донатах из API
+2025-08-10 01:43:24 [INFO] 127.0.0.1 - - [10/Aug/2025 01:43:24] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:44:07 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:44:07 [WARNING] Нет данных о донатах из API
+2025-08-10 01:44:28 [INFO] 127.0.0.1 - - [10/Aug/2025 01:44:28] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:45:29 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:45:29 [WARNING] Нет данных о донатах из API
+2025-08-10 01:46:49 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:46:49 [WARNING] Нет данных о донатах из API
+2025-08-10 01:48:07 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:48:07 [WARNING] Нет данных о донатах из API
+2025-08-10 01:48:47 [INFO] 127.0.0.1 - - [10/Aug/2025 01:48:47] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:48:49 [INFO] 127.0.0.1 - - [10/Aug/2025 01:48:49] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:49:06 [INFO] 127.0.0.1 - - [10/Aug/2025 01:49:06] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:49:09 [INFO] 127.0.0.1 - - [10/Aug/2025 01:49:09] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 01:49:29 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 01:49:29 [WARNING] Нет данных о донатах из API
+2025-08-10 02:02:22 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.128.233.73:5000
+2025-08-10 02:02:22 [INFO] [33mPress CTRL+C to quit[0m
+2025-08-10 02:02:24 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:02:24 [WARNING] Нет данных о донатах из API
+2025-08-10 02:02:56 [INFO] 127.0.0.1 - - [10/Aug/2025 02:02:56] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:02:56 [INFO] 127.0.0.1 - - [10/Aug/2025 02:02:56] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:02:57 [INFO] 127.0.0.1 - - [10/Aug/2025 02:02:57] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:02:58 [INFO] 127.0.0.1 - - [10/Aug/2025 02:02:58] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:03:16 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:03:16 [WARNING] Нет данных о донатах из API
+2025-08-10 02:03:26 [INFO] 127.0.0.1 - - [10/Aug/2025 02:03:26] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:03:50 [INFO] 127.0.0.1 - - [10/Aug/2025 02:03:50] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:04:02 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:04:02 [WARNING] Нет данных о донатах из API
+2025-08-10 02:04:56 [INFO] 127.0.0.1 - - [10/Aug/2025 02:04:56] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:04:57 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Read timed out. (read timeout=10)
+2025-08-10 02:04:57 [WARNING] Нет данных о донатах из API
+2025-08-10 02:04:58 [INFO] 127.0.0.1 - - [10/Aug/2025 02:04:58] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:06:02 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:06:02 [WARNING] Нет данных о донатах из API
+2025-08-10 02:06:09 [INFO] 127.0.0.1 - - [10/Aug/2025 02:06:09] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:06:11 [INFO] 127.0.0.1 - - [10/Aug/2025 02:06:11] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:06:36 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:06:36 [WARNING] Нет данных о донатах из API
+2025-08-10 02:07:17 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Read timed out. (read timeout=10)
+2025-08-10 02:07:17 [WARNING] Нет данных о донатах из API
+2025-08-10 02:07:54 [INFO] 127.0.0.1 - - [10/Aug/2025 02:07:54] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:07:56 [INFO] 127.0.0.1 - - [10/Aug/2025 02:07:56] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:08:36 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:08:36 [WARNING] Нет данных о донатах из API
+2025-08-10 02:09:20 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:09:20 [WARNING] Нет данных о донатах из API
+2025-08-10 02:10:04 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:10:04 [WARNING] Нет данных о донатах из API
+2025-08-10 02:10:21 [INFO] 127.0.0.1 - - [10/Aug/2025 02:10:21] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:10:43 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:10:43 [WARNING] Нет данных о донатах из API
+2025-08-10 02:11:45 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:11:45 [WARNING] Нет данных о донатах из API
+2025-08-10 02:13:16 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:13:16 [WARNING] Нет данных о донатах из API
+2025-08-10 02:14:22 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Read timed out. (read timeout=10)
+2025-08-10 02:14:22 [WARNING] Нет данных о донатах из API
+2025-08-10 02:15:10 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:15:10 [WARNING] Нет данных о донатах из API
+2025-08-10 02:15:51 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:15:51 [WARNING] Нет данных о донатах из API
+2025-08-10 02:16:58 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:16:58 [WARNING] Нет данных о донатах из API
+2025-08-10 02:17:33 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:17:33 [WARNING] Нет данных о донатах из API
+2025-08-10 02:17:35 [INFO] 127.0.0.1 - - [10/Aug/2025 02:17:35] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:17:39 [INFO] 127.0.0.1 - - [10/Aug/2025 02:17:39] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:17:48 [INFO] 127.0.0.1 - - [10/Aug/2025 02:17:48] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:18:05 [INFO] 127.0.0.1 - - [10/Aug/2025 02:18:05] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:18:05 [INFO] 127.0.0.1 - - [10/Aug/2025 02:18:05] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:18:07 [INFO] 127.0.0.1 - - [10/Aug/2025 02:18:07] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:19:04 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:19:04 [WARNING] Нет данных о донатах из API
+2025-08-10 02:20:00 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:20:00 [WARNING] Нет данных о донатах из API
+2025-08-10 02:20:51 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:20:51 [WARNING] Нет данных о донатах из API
+2025-08-10 02:22:09 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:22:09 [WARNING] Нет данных о донатах из API
+2025-08-10 02:23:11 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:23:11 [WARNING] Нет данных о донатах из API
+2025-08-10 02:24:14 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:24:14 [WARNING] Нет данных о донатах из API
+2025-08-10 02:25:12 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:25:12 [WARNING] Нет данных о донатах из API
+2025-08-10 02:26:05 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:26:05 [WARNING] Нет данных о донатах из API
+2025-08-10 02:27:23 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:27:23 [WARNING] Нет данных о донатах из API
+2025-08-10 02:28:40 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:28:40 [WARNING] Нет данных о донатах из API
+2025-08-10 02:29:23 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:29:23 [WARNING] Нет данных о донатах из API
+2025-08-10 02:30:47 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Read timed out. (read timeout=10)
+2025-08-10 02:30:47 [WARNING] Нет данных о донатах из API
+2025-08-10 02:31:43 [INFO] 127.0.0.1 - - [10/Aug/2025 02:31:43] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:31:57 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Read timed out. (read timeout=10)
+2025-08-10 02:31:57 [WARNING] Нет данных о донатах из API
+2025-08-10 02:34:06 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.128.233.73:5000
+2025-08-10 02:34:06 [INFO] [33mPress CTRL+C to quit[0m
+2025-08-10 02:34:17 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Read timed out. (read timeout=10)
+2025-08-10 02:34:17 [WARNING] Нет данных о донатах из API
+2025-08-10 02:34:57 [INFO] 127.0.0.1 - - [10/Aug/2025 02:34:57] "[31m[1mGET /telegram_webhook HTTP/1.1[0m" 405 -
+2025-08-10 02:35:35 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Read timed out. (read timeout=10)
+2025-08-10 02:35:35 [WARNING] Нет данных о донатах из API
+2025-08-10 02:36:45 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:36:45 [WARNING] Нет данных о донатах из API
+2025-08-10 02:37:48 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:37:48 [WARNING] Нет данных о донатах из API
+2025-08-10 02:38:28 [INFO] 127.0.0.1 - - [10/Aug/2025 02:38:28] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:38:49 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:38:49 [WARNING] Нет данных о донатах из API
+2025-08-10 02:38:59 [INFO] 127.0.0.1 - - [10/Aug/2025 02:38:59] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:39:51 [INFO] 127.0.0.1 - - [10/Aug/2025 02:39:51] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:39:54 [INFO] 127.0.0.1 - - [10/Aug/2025 02:39:54] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:40:00 [INFO] 127.0.0.1 - - [10/Aug/2025 02:40:00] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:40:03 [INFO] 127.0.0.1 - - [10/Aug/2025 02:40:03] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:40:14 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:40:14 [WARNING] Нет данных о донатах из API
+2025-08-10 02:41:04 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:41:04 [WARNING] Нет данных о донатах из API
+2025-08-10 02:41:47 [ERROR] Ошибка при получении донатов через API: 401 Client Error: Unauthorized for url: https://www.donationalerts.com/api/v1/alerts/donations
+2025-08-10 02:41:47 [WARNING] Нет данных о донатах из API
+2025-08-10 02:43:11 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x1028069a0>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:43:11 [WARNING] Нет данных о донатах из API
+2025-08-10 02:43:40 [INFO] 127.0.0.1 - - [10/Aug/2025 02:43:40] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:44:36 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10276d580>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:44:36 [WARNING] Нет данных о донатах из API
+2025-08-10 02:45:31 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10280e280>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:45:31 [WARNING] Нет данных о донатах из API
+2025-08-10 02:46:56 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10280edc0>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:46:56 [WARNING] Нет данных о донатах из API
+2025-08-10 02:47:52 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x102afc730>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:47:52 [WARNING] Нет данных о донатах из API
+2025-08-10 02:48:48 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10280eac0>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:48:48 [WARNING] Нет данных о донатах из API
+2025-08-10 02:49:45 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10276deb0>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:49:45 [WARNING] Нет данных о донатах из API
+2025-08-10 02:51:16 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x1027ebfa0>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:51:16 [WARNING] Нет данных о донатах из API
+2025-08-10 02:52:17 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x102afc670>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:52:17 [WARNING] Нет данных о донатах из API
+2025-08-10 02:54:52 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.128.233.73:5000
+2025-08-10 02:54:52 [INFO] [33mPress CTRL+C to quit[0m
+2025-08-10 02:55:02 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x1028665e0>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:55:02 [WARNING] Нет данных о донатах из API
+2025-08-10 02:55:53 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10284e400>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:55:53 [WARNING] Нет данных о донатах из API
+2025-08-10 02:55:54 [INFO] 127.0.0.1 - - [10/Aug/2025 02:55:54] "[31m[1mGET /telegram_webhook HTTP/1.1[0m" 405 -
+2025-08-10 02:57:14 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x1028dbb80>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:57:14 [WARNING] Нет данных о донатах из API
+2025-08-10 02:57:33 [INFO] 127.0.0.1 - - [10/Aug/2025 02:57:33] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:57:36 [INFO] 127.0.0.1 - - [10/Aug/2025 02:57:36] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:57:38 [INFO] 127.0.0.1 - - [10/Aug/2025 02:57:38] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:57:40 [INFO] 127.0.0.1 - - [10/Aug/2025 02:57:40] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:57:41 [INFO] 127.0.0.1 - - [10/Aug/2025 02:57:41] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:57:43 [INFO] 127.0.0.1 - - [10/Aug/2025 02:57:43] "POST /telegram_webhook HTTP/1.1" 200 -
+2025-08-10 02:58:06 [ERROR] Ошибка при получении донатов через API: HTTPSConnectionPool(host='www.donationalerts.com', port=443): Max retries exceeded with url: /api/v1/alerts/donations (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x1028ff430>, 'Connection to www.donationalerts.com timed out. (connect timeout=10)'))
+2025-08-10 02:58:06 [WARNING] Нет данных о донатах из API

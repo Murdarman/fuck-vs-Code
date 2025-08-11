@@ -1,0 +1,100 @@
+{
+  "7870344491_eb27a3db": {
+    "user_id": 7870344491,
+    "username": "nolegitplay",
+    "tariff": null,
+    "status": "none",
+    "created_at": "2025-08-10T01:42:49.569051"
+  },
+  "7870344491_1cb5ccfb": {
+    "user_id": 7870344491,
+    "username": "nolegitplay",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T01:43:24.951437"
+  },
+  "8177487843_d75eee18": {
+    "user_id": 8177487843,
+    "username": "Onnyacutee",
+    "tariff": null,
+    "status": "none",
+    "created_at": "2025-08-10T01:48:47.117767"
+  },
+  "8177487843_0b6fd37d": {
+    "user_id": 8177487843,
+    "username": "Onnyacutee",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T01:48:49.267989"
+  },
+  "8406556778_9af83786": {
+    "user_id": 8406556778,
+    "username": "NoUsername",
+    "tariff": null,
+    "status": "none",
+    "created_at": "2025-08-10T01:49:06.970994"
+  },
+  "7870344491_2039323b": {
+    "user_id": 7870344491,
+    "username": "nolegitplay",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:03:50.755274"
+  },
+  "8177487843_aba5467e": {
+    "user_id": 8177487843,
+    "username": "Onnyacutee",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:04:58.185588"
+  },
+  "7870344491_958f92a2": {
+    "user_id": 7870344491,
+    "username": "nolegitplay",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:06:11.233526"
+  },
+  "8177487843_c3fd1c7f": {
+    "user_id": 8177487843,
+    "username": "Onnyacutee",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:07:56.752659"
+  },
+  "8177487843_e7e00bd3": {
+    "user_id": 8177487843,
+    "username": "Onnyacutee",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:17:39.106587"
+  },
+  "8177487843_f938f630": {
+    "user_id": 8177487843,
+    "username": "Onnyacutee",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:18:07.589759"
+  },
+  "7870344491_f5c7d9f2": {
+    "user_id": 7870344491,
+    "username": "nolegitplay",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:38:59.464501"
+  },
+  "8177487843_54cd34ff": {
+    "user_id": 8177487843,
+    "username": "Onnyacutee",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:40:03.446228"
+  },
+  "8177487843_03cba631": {
+    "user_id": 8177487843,
+    "username": "Onnyacutee",
+    "tariff": "standard",
+    "status": "waiting",
+    "created_at": "2025-08-10T02:43:40.291232"
+  }
+}
